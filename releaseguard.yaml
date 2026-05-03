@@ -1,0 +1,24 @@
+project:
+  name: matrix
+
+scan:
+  include:
+    - lib/
+    - android/
+    - ios/
+    - pubspec.yaml
+
+  exclude:
+    - test/
+    - build/
+
+rules:
+  disabled_button: true
+  placeholder_text: true
+  debug_print: true
+  android_permissions: true
+  ios_privacy: true
+
+report:
+  format: console
+  output: build/releaseguard/
